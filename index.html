@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CodeMaster Academy – Introdução à Programação</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header>
+    <div class="nav">
+      <a href="#topo" class="logo" aria-label="CodeMaster Academy - início">
+        <!-- Logo fictício (inline SVG) com paleta nova -->
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <defs>
+            <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#7C3AED" />
+              <stop offset="1" stop-color="#2563EB" />
+            </linearGradient>
+          </defs>
+          <path d="M12 3l8 5v8l-8 5-8-5V8l8-5zm0 3.2L6.5 9 12 12.2 17.5 9 12 6.2z" fill="url(#g)" />
+        </svg>
+        <span>CodeMaster Academy</span>
+      </a>
+      <nav aria-label="Menu principal">
+        <ul>
+          <li><a href="#curso">Curso</a></li>
+          <li><a href="#beneficios">Benefícios</a></li>
+          <li><a href="#conteudo">Conteúdo</a></li>
+          <li><a href="#inscricao">Inscrição</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="curso" class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Introdução à Programação: comece do zero e avance com confiança</h1>
+        <p class="subtitle">
+          Domine os fundamentos de lógica, estruturas básicas, e dê seus primeiros passos com
+          <strong>Python</strong>, <strong>HTML</strong> e <strong>CSS</strong> em projetos práticos e guiados.
+        </p>
+        <div class="hero-actions">
+          <button class="cta" id="ctaBtn" aria-label="Ir para inscrição">🚀 Inscreva-se</button>
+          <div class="chip seats">Vagas restantes: <span id="seatsCount" aria-live="polite">30</span></div>
+        </div>
+      </div>
+
+      <div class="art" aria-hidden="true">
+        <div class="chip">💻 Aula prática + Projetos</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefícios -->
+  <section id="beneficios" class="section">
+    <h2>Por que escolher este curso?</h2>
+    <p class="lead">Uma experiência pensada para iniciantes, com foco no aprendizado prático e no desenvolvimento de um mindset de programador.</p>
+
+    <div class="cards">
+      <article class="card">
+        <div class="icon purple">⌨️</div>
+        <h3>Do zero ao primeiro código</h3>
+        <p>Conteúdo passo a passo, da lógica básica às suas primeiras aplicações em Python e na web.</p>
+      </article>
+
+      <article class="card">
+        <div class="icon cyan">🧩</div>
+        <h3>Aprenda na prática</h3>
+        <p>Exercícios e mini projetos para consolidar conceitos e criar um portfólio inicial.</p>
+      </article>
+
+      <article class="card">
+        <div class="icon navy">🤝</div>
+        <h3>Suporte da comunidade</h3>
+        <p>Ambiente colaborativo para tirar dúvidas, receber feedback e evoluir junto.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Conteúdo do Curso -->
+  <section id="conteudo" class="section syllabus" aria-labelledby="title-conteudo">
+    <div class="panel">
+      <div>
+        <h2 id="title-conteudo">Conteúdo do Curso</h2>
+        <p class="lead">Veja os módulos e o que você vai aprender em cada etapa.</p>
+      </div>
+      <div class="modules">
+        <article class="module">
+          <h3>Módulo 1 — Fundamentos</h3>
+          <ul>
+            <li>Lógica de programação e pensamento computacional</li>
+            <li>Variáveis, tipos e operadores</li>
+            <li>Fluxo: condicionais e loops</li>
+          </ul>
+        </article>
+        <article class="module">
+          <h3>Módulo 2 — Python na prática</h3>
+          <ul>
+            <li>Funções e módulos</li>
+            <li>Estruturas de dados (listas, dicionários)</li>
+            <li>Mini-projeto de console</li>
+          </ul>
+        </article>
+        <article class="module">
+          <h3>Módulo 3 — Web básica</h3>
+          <ul>
+            <li>HTML semântico e CSS moderno</li>
+            <li>JavaScript básico (DOM e eventos)</li>
+            <li>Projeto: página responsiva</li>
+          </ul>
+        </article>
+        <article class="module">
+          <h3>Módulo 4 — Portfólio inicial</h3>
+          <ul>
+            <li>Boas práticas e publicação</li>
+            <li>Melhorias de acessibilidade</li>
+            <li>Checklist de carreira</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Inscrição -->
+  <section id="inscricao" class="section signup" aria-labelledby="title-inscricao">
+    <div class="panel">
+      <div>
+        <h2 id="title-inscricao">Garanta sua prioridade</h2>
+        <p>Deixe seu email para receber datas, valores e condições especiais de lançamento.</p>
+
+        <form id="emailForm" class="email-form" novalidate>
+          <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" autocomplete="email" required aria-label="Seu e-mail" />
+          <button type="submit" aria-label="Enviar e-mail de interesse">Quero ser avisado</button>
+        </form>
+        <div id="emailFeedback" class="feedback" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer id="contato">
+    <div class="footer-wrap">
+      <div class="footer-links" aria-label="Links úteis">
+        <a href="#" rel="nofollow noopener">Termos</a>
+        <a href="#" rel="nofollow noopener">Privacidade</a>
+        <a href="#" rel="nofollow noopener">Suporte</a>
+        <a href="#" rel="nofollow noopener">Carreiras</a>
+      </div>
+      <div class="copy">© CodeMaster Academy – 2025</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
